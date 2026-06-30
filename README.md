@@ -5,7 +5,7 @@ An interactive HR Analytics Dashboard built in Tableau to analyze employee attri
 This project presents an interactive HR Analytics Dashboard developed using Tableau to analyze employee attrition, workforce demographics, salary trends, department performance, and business travel patterns. The dashboard enables HR professionals and business leaders to monitor key workforce metrics through dynamic filters and intuitive visualizations, supporting data-driven decision-making.
 
 ## Dashboard Preview
-
+<img width="1365" height="767" alt="HR Analytics Dashboard" src="https://github.com/user-attachments/assets/6939fbdb-aa45-45c5-b0d5-4b227187f13d" />
 
 ## Objectives
 1. Analyze overall employee attrition.
